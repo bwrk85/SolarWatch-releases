@@ -30,11 +30,15 @@ The **Help** tab in the app has the full guide, including troubleshooting.
 
 SolarWatch works on its own: the phone reads your systems while the app is open and records history in the background. Some systems (local Modbus inverters, for example) can only be reached on your home Wi-Fi.
 
-If you have a computer or NAS that's always on, you can also run the **SolarWatch server** in Docker. It reads everything around the clock, keeps the history, and the app shows its data from anywhere. See [SolarWatch-server-releases](https://github.com/bwrk85/SolarWatch-server-releases) for how to set it up. You don't need it to get started.
+If you have a computer or NAS that's always on, you can also run the **SolarWatch server** in Docker, or as a Home Assistant add-on. It reads everything around the clock, keeps the history, and the app shows its data from anywhere. See [SolarWatch-server-releases](https://github.com/bwrk85/SolarWatch-server-releases) for how to set it up. You don't need it to get started.
+
+### Home Assistant
+
+With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. The app's **Help → Home Assistant** walks through it.
 
 ## Updates
 
-SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** this version (Settings → App updates). If you run the SolarWatch server, the app can update that too. The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
+SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** this version (Settings → App updates). If you run the SolarWatch server, the app can update that too (unless it's the Home Assistant add-on, which Home Assistant updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
 
 ## Your details
 
