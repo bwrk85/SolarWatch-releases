@@ -34,8 +34,8 @@ If you have a computer or NAS that's always on, you can also run the **SolarWatc
 
 ## Updates
 
-SolarWatch checks this page for new versions by itself and installs them (Settings → App updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
+SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** this version (Settings → App updates). If you run the SolarWatch server, the app can update that too. The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
 
 ## Your details
 
-Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. Nothing is sent to the author of SolarWatch.
+Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. A settings backup holds them too, encrypted with a passphrase you choose. For the House view's weather, a rough location (about a kilometre) is sent to Open-Meteo. Nothing is sent to the author of SolarWatch.
