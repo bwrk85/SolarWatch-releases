@@ -24,7 +24,7 @@ This page is where SolarWatch is published. The app's source code isn't public.
 3. Tap **Save**. The **Now** tab fills in within a minute.
 4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent.
 
-The **Help** tab in the app has the full guide, including troubleshooting.
+The **Help** tab in the app has the full guide, including troubleshooting, in sections you can open and fold, with a search box that finds your brand, model or any keyword.
 
 ### App only, or with a server
 
@@ -32,7 +32,7 @@ SolarWatch works on its own: the phone reads your systems while the app is open 
 
 If you have a computer or NAS that's always on, you can also run the **SolarWatch server** in Docker, or as a Home Assistant add-on. It reads everything around the clock, keeps the history, and the app shows its data from anywhere. See [SolarWatch-server-releases](https://github.com/bwrk85/SolarWatch-server-releases) for how to set it up. You don't need it to get started.
 
-The server also has a web interface that works in any browser, so **iPhone and iPad** owners can use SolarWatch without the Android app: open the server's address in Safari, set everything up under **Settings**, and tap Share → **Add to Home Screen** to open it like an app. With a server you can also use the Android app on several phones, tablets or a wall console at once; they all share the server's settings, and a change on one shows up on the others within seconds.
+The server also has a web interface that works in any browser, so **iPhone and iPad** owners can use SolarWatch without the Android app: open the server's address in Safari, set everything up under **Settings**, and tap Share → **Add to Home Screen** to open it like an app. With a server you can also use the Android app on several phones, tablets or a wall console at once; they all share the server's settings, and a change on one shows up on the others within seconds. To connect a device that can't paste, such as a locked-down wall console, tap **Share connection** on a phone that's already connected (Settings → SolarWatch server → Use a SolarWatch server) and **Scan QR code** on the new device; it fills in the server address, API key and Cloudflare Access details for you. No phone set up yet? The server's web interface shows the same code under Settings → Server → **Share connection with an app**. **Help → Setting up another device by QR code** has the steps.
 
 ### Home Assistant
 
@@ -40,7 +40,11 @@ With the server, SolarWatch can send your solar, home, grid, battery and EV figu
 
 ### Moving the server to a new machine
 
-**Settings → SolarWatch server → Back up and restore → Back up server** saves everything on your server (history, settings and logins) in one passphrase-encrypted file, on your phone (or a cloud drive through the file picker) or on a Windows/NAS file share. Connect the app to the new server, in Portainer or as a Home Assistant add-on, and tap **Restore server**. **Help → Moving the SolarWatch server to a new machine** has the steps.
+**Settings → SolarWatch server → Installer → Back up server** (unlocked with the installer password set on the server) saves everything on your server (history, settings and logins) in one passphrase-encrypted file, on your phone (or a cloud drive through the file picker) or on a Windows/NAS file share. Connect the app to the new server, in Portainer or as a Home Assistant add-on, and tap **Restore server**. **Help → Moving the SolarWatch server to a new machine** has the steps.
+
+### Scheduled backups
+
+**Settings → SolarWatch server → Installer → Scheduled backups** has the server back itself up every day, week or month, everything or settings only, keeping the newest few. They go to the server's data folder, your own Google Drive or a Windows/NAS file share, encrypted with a passphrase you choose. Off until you switch it on. **Help → Scheduled server backups** has the steps, including setting up Google Drive.
 
 ## Updates
 
