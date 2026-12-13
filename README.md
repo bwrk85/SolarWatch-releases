@@ -32,9 +32,15 @@ SolarWatch works on its own: the phone reads your systems while the app is open 
 
 If you have a computer or NAS that's always on, you can also run the **SolarWatch server** in Docker, or as a Home Assistant add-on. It reads everything around the clock, keeps the history, and the app shows its data from anywhere. See [SolarWatch-server-releases](https://github.com/bwrk85/SolarWatch-server-releases) for how to set it up. You don't need it to get started.
 
+The server also has a web interface that works in any browser, so **iPhone and iPad** owners can use SolarWatch without the Android app: open the server's address in Safari, set everything up under **Settings**, and tap Share → **Add to Home Screen** to open it like an app. With a server you can also use the Android app on several phones, tablets or a wall console at once; they all share the server's settings, and a change on one shows up on the others within seconds.
+
 ### Home Assistant
 
 With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. The app's **Help → Home Assistant** walks through it.
+
+### Moving the server to a new machine
+
+**Settings → SolarWatch server → Back up and restore → Back up server** saves everything on your server (history, settings and logins) in one passphrase-encrypted file, on your phone (or a cloud drive through the file picker) or on a Windows/NAS file share. Connect the app to the new server, in Portainer or as a Home Assistant add-on, and tap **Restore server**. **Help → Moving the SolarWatch server to a new machine** has the steps.
 
 ## Updates
 
@@ -42,4 +48,4 @@ SolarWatch checks this page for new versions by itself and asks before installin
 
 ## Your details
 
-Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. A settings backup holds them too, encrypted with a passphrase you choose. For the House view's weather, a rough location (about a kilometre) is sent to Open-Meteo. Nothing is sent to the author of SolarWatch.
+Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. A settings backup or full server backup holds them too, encrypted with a passphrase you choose. For the House view's weather, a rough location (about a kilometre) is sent to Open-Meteo. Nothing is sent to the author of SolarWatch.
