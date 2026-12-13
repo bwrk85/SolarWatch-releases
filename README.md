@@ -22,7 +22,8 @@ This page is where SolarWatch is published. The app's source code isn't public.
 1. Open **Settings** in the app.
 2. Switch on each system you have. Every card has a **Help** button that explains what to enter and where to find it, such as logins, API keys, site IDs and inverter IP addresses.
 3. Tap **Save**. The **Now** tab fills in within a minute.
-4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent.
+4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent, and the Now tab can keep score on this bill. Add your battery's size under **Battery and solar panels** to see how long it will last at the current rate.
+5. Under **App → Alerts**, choose which phone notifications you want: when you're paying for grid power, and when the battery reaches its reserve. With a server they come around the clock; without one, only while the app is open.
 
 The **Help** tab in the app has the full guide, including troubleshooting, in sections you can open and fold, with a search box that finds your brand, model or any keyword.
 
@@ -36,7 +37,7 @@ The server also has a web interface that works in any browser, so **iPhone and i
 
 ### Home Assistant
 
-With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. The app's **Help → Home Assistant** walks through it.
+With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. It can also read power sensors you already have in Home Assistant, such as a hot water system or pool pump, and show them on the Now tab (**Read from Home Assistant** in the same place). The app's **Help → Home Assistant** and **Help → Reading Home Assistant sensors** walk through it.
 
 ### Moving the server to a new machine
 
