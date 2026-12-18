@@ -22,7 +22,7 @@ This page is where SolarWatch is published. The app's source code isn't public.
 1. Open **Settings** in the app.
 2. Switch on each system you have. Every card has a **Help** button that explains what to enter and where to find it, such as logins, API keys, site IDs and inverter IP addresses.
 3. Tap **Save**. The **Now** tab fills in within a minute.
-4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent, and the Now tab can keep score on this bill. Add your battery's size under **Battery and solar panels** to see how long it will last at the current rate.
+4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent, and the Now tab can keep score on this bill. Add your battery's size under **Battery and solar panels** to see how long it will last at the current rate. Add your panels there too, and your location under **App → Sunrise and sunset**, and the Now tab shows a **Next days** forecast of what the panels should make and what the home uses.
 5. Under **App → Alerts**, choose which phone notifications you want: when you're paying for grid power, and when the battery reaches its reserve. With a server they come around the clock; without one, only while the app is open.
 
 The **Help** tab in the app has the full guide, including troubleshooting, in sections you can open and fold, with a search box that finds your brand, model or any keyword.
@@ -53,4 +53,4 @@ SolarWatch checks this page for new versions by itself and asks before installin
 
 ## Your details
 
-Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. A settings backup or full server backup holds them too, encrypted with a passphrase you choose. For the House view's weather, a rough location (about a kilometre) is sent to Open-Meteo. Nothing is sent to the author of SolarWatch.
+Logins and keys are stored encrypted on your phone (or on your own server, if you run one) and are only sent to the companies whose systems you connect. A settings backup or full server backup holds them too, encrypted with a passphrase you choose. For the House view's weather, a rough location (about a kilometre) is sent to Open-Meteo. If you add a Solcast key for a better solar forecast, your own server sends it, with your Solcast site IDs, to Solcast. Nothing is sent to the author of SolarWatch.
