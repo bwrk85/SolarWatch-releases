@@ -10,6 +10,7 @@ This page is where SolarWatch is published. The app's source code isn't public.
 - **EV chargers:** myenergi Zappi, Tesla Wall Connector, Fronius Wattpilot, Ohme, Easee, Wallbox, Sigen chargers, and any charger that speaks OCPP 1.6J (that one needs the SolarWatch server).
 - **Cars:** Tesla (with a Tesla account), or an estimate of the charge for any other EV.
 - **Electricity prices:** your own feed-in and purchase rates by time of day, or live Amber Electric prices (Australia).
+- **Compare plans:** enter another plan's rates (time blocks, daily limits, feed-in tariff, supply charge) and see what a bill would have cost on it, or with no solar or battery at all.
 
 ## Install the app
 
