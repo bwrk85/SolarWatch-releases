@@ -50,6 +50,8 @@ With the server, SolarWatch can send your solar, home, grid, battery and EV figu
 
 **Settings → SolarWatch server → Installer → Polling** (also in the web interface) sets how often the server reads each source, for installers who want a local inverter read faster or a cloud service more gently. Every source you change has **Back to default**, so its usual pace never has to be remembered. **Help → How often each source is read (Polling)** has the details.
 
+**Settings → SolarWatch server → Installer → Grid charging** (also in the web interface) lets the server charge a GoodWe hybrid's battery from the grid in the free windows the Battery plan picks, so you don't pay for imports later. It works over your home network (Modbus), starts off, begins with a dry run that only logs what it would do, keeps to limits you set (highest battery level, share of the inverter's power, changes per day) reads and lists the inverter's first four time slots (your own TOU schedule is never changed; it writes only to the first empty one) and stops itself if the inverter's clock is wrong, a write isn't kept or something else changes the same setting. Stop is always one tap away. **Help → Charging the battery from the grid (Grid charging)** has the steps.
+
 ## Updates
 
 SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** this version (Settings → App updates). If you run the SolarWatch server, the app can update that too (unless it's the Home Assistant add-on, which Home Assistant updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
