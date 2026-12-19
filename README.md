@@ -48,6 +48,8 @@ With the server, SolarWatch can send your solar, home, grid, battery and EV figu
 
 **Settings → SolarWatch server → Installer → Scheduled backups** has the server back itself up every day, week or month, everything or settings only, keeping the newest few. They go to the server's data folder, your own Google Drive or a Windows/NAS file share, encrypted with a passphrase you choose. Off until you switch it on. **Help → Scheduled server backups** has the steps, including setting up Google Drive.
 
+**Settings → SolarWatch server → Installer → Polling** (also in the web interface) sets how often the server reads each source, for installers who want a local inverter read faster or a cloud service more gently. Every source you change has **Back to default**, so its usual pace never has to be remembered. **Help → How often each source is read (Polling)** has the details.
+
 ## Updates
 
 SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** this version (Settings → App updates). If you run the SolarWatch server, the app can update that too (unless it's the Home Assistant add-on, which Home Assistant updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
