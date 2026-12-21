@@ -8,7 +8,7 @@ This page is where SolarWatch is published. The app's source code isn't public.
 
 - **Solar inverters and batteries:** GoodWe, SolarEdge, FoxESS, Sungrow, Tesla Powerwall (local or with a Tesla account), Sigenergy, Fronius, Enphase IQ Gateway, Deye / Sunsynk (Solarman logger), Huawei, SMA and Alpha ESS. You can have more than one.
 - **EV chargers:** myenergi Zappi, Tesla Wall Connector, Fronius Wattpilot, Ohme, Easee, Wallbox, Evnex (E2), GoodWe EV chargers (HCA), Sigen chargers, and any charger that speaks OCPP 1.6J (that one needs the SolarWatch server).
-- **Cars:** Tesla (with a Tesla account), or an estimate of the charge for any other EV.
+- **Cars:** Tesla (with a Tesla account), Volvo (with a free Volvo developer application), or an estimate of the charge for any other EV.
 - **Electricity prices:** your own feed-in and purchase rates by time of day (or pick your plan from the ones retailers publish on Energy Made Easy and fill them in), or live Amber Electric prices (Australia).
 - **Compare plans:** enter another plan's rates (time blocks, daily limits, feed-in tariff, supply charge) and see what a bill would have cost on it, or with no solar or battery at all. Or browse the plans retailers publish for your area (the ones Energy Made Easy shows) and fill a plan's rates in with a tap. You can also try Amber without an account: SolarWatch estimates a bill (or a week) on Amber from AEMO's free wholesale prices, and with a home battery can re-run it to follow Amber's prices.
 
