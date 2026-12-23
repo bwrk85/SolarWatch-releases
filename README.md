@@ -62,7 +62,7 @@ With the server, SolarWatch can send your solar, home, grid, battery and EV figu
 
 ## Updates
 
-SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** (Settings → App → App updates). If you run the SolarWatch server, the same pop-up covers it too, with a tick box for the server and one for the app so you can update just one. The server updates first and the app follows once the server is back (unless the server is the Home Assistant add-on, which Home Assistant updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
+SolarWatch checks this page for new versions by itself and asks before installing one: **Update now**, **Later** or **Skip** (Settings → App → App updates). If you run the SolarWatch server, the same pop-up covers it too, once both have been checked, with a tick box for the server and one for the app so you can update just one. The server updates first and the app follows once the server is back (unless the server is the Home Assistant add-on, which Home Assistant updates). The first time, Android asks you to allow SolarWatch to install apps: tap **Allow** and switch on **Allow from this source**. After each update, "What's new" shows what changed.
 
 ## Your details
 
