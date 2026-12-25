@@ -1,6 +1,6 @@
 # SolarWatch
 
-SolarWatch is an Android app that shows your solar, battery, EV charger, car and electricity prices together in one place, even when they come from different brands. It works out where your power is going (solar to the house, battery, grid or car) and keeps daily, weekly and monthly graphs with what you earned and spent.
+SolarWatch is an Android app that shows your solar, battery, EV charger and car together in one place, even when they come from different brands. It works out where your power is going (solar to the house, battery, grid or car) and keeps daily, weekly and monthly graphs with what you earned and spent.
 
 This page is where SolarWatch is published. The app's source code isn't public.
 
@@ -10,9 +10,13 @@ This page is where SolarWatch is published. The app's source code isn't public.
 - **EV chargers:** myenergi Zappi, Tesla Wall Connector, Fronius Wattpilot, Ohme, Easee, Wallbox, Evnex (E2), GoodWe EV chargers (HCA), Sigen chargers, and any charger that speaks OCPP 1.6J (that one needs the SolarWatch server).
 - **Air conditioners:** ducted systems with a Polyaire AirTouch 5 console: what each air conditioner and zone is doing, their temperatures, and which rooms are outside your comfortable range. With a SolarWatch server it also learns what the air conditioner draws, has a guided test run, and suggests set temperatures when power is free or the battery would run short. It only reads and suggests, unless you switch on its control of the set temperature (off by default, not yet tried on a real AirTouch).
 - **Cars:** Tesla (with a Tesla account), Volvo (with a free Volvo developer application), or an estimate of the charge for any other EV.
-- **Electricity prices:** your own feed-in and purchase rates by time of day (or pick your plan from the ones retailers publish on Energy Made Easy and fill them in), or live Amber Electric prices (Australia).
-- **Compare plans:** enter another plan's rates (time blocks, daily limits, feed-in tariff, supply charge) and see what a bill would have cost on it, or with no solar or battery at all. Or browse the plans retailers publish for your area (the ones Energy Made Easy shows) and fill a plan's rates in with a tap. You can also try Amber without an account: SolarWatch estimates a bill (or a week) on Amber from AEMO's free wholesale prices, and with a home battery can re-run it to follow Amber's prices.
+- **Your electricity rates:** your own feed-in and purchase rates by time of day (or pick your plan from the ones retailers publish on Energy Made Easy and fill them in). Optional add-on for Amber Electric (Australia): live prices, or an estimate of your bill on Amber.
+- **Compare plans:** enter another plan's rates (time blocks, daily limits, feed-in tariff, supply charge) and see what a bill would have cost on it, or with no solar or battery at all. Or browse the plans retailers publish for your area (the ones Energy Made Easy shows) and fill a plan's rates in with a tap.
 - **SolarEdge extras:** open SolarEdge alerts show on the Now tab, gaps in Trends are filled from SolarEdge's own history (FoxESS Cloud, Alpha ESS, Tesla Fleet API and Fronius history too, plus car charging from Easee, Ohme and Evnex), and you can see how many of its requests are left. An optional switch skips inverter cloud checks overnight where there's no battery.
+
+## Home screen widgets
+
+Six widgets put the figures on your phone's home screen: **Power now**, **Battery**, **Today** (forecast and battery plan), **Overview** (everything at once, with car charging and the last 7 days), **Bill so far** and **Car charging**. Press and hold the home screen, tap **Widgets** and find SolarWatch. They update about every 15 minutes, on a tap of the refresh arrow and while the app is open. The app's **Help → Home screen widgets** has the details.
 
 ## Install the app
 
