@@ -15,6 +15,10 @@ This page is where SolarWatch is published. The app's source code isn't public.
 - **Car page:** with a car or an EV charger set up, see the car's charge, run the charger, check the plan for your next trip, see how much of the charge came from your own solar, and keep an odometer record with your charge history that you can export as CSV for a fleet company or tax.
 - **SolarEdge extras:** open SolarEdge alerts show on the Home page, gaps in Trends are filled from SolarEdge's own history (FoxESS Cloud, Alpha ESS, Tesla Fleet API and Fronius history too, plus car charging from Easee, Ohme and Evnex), and you can see how many of its requests are left. An optional switch skips inverter cloud checks overnight where there's no battery.
 
+## Console mode (tablets and wall panels)
+
+Put SolarWatch on a tablet or wall panel and switch on **Settings → App → Console mode** to get one full-screen, landscape page: the time, the weather, the animated House with live readings, the next days' forecast and your air conditioner's controls. It's set on that device only, so your phone stays as it is. It can keep the screen on, go to sleep after a time you choose, dim at night and lock the air con controls. A SolarWatch server is highly recommended.
+
 ## Home screen widgets
 
 Six widgets put the figures on your phone's home screen: **Power now**, **Battery**, **Today** (forecast and battery plan), **Overview** (everything at once, with car charging and the last 7 days), **Bill so far** and **Car charging**. Press and hold the home screen, tap **Widgets** and find SolarWatch. They update about every 15 minutes, on a tap of the refresh arrow and while the app is open. The app's **Help → Home screen widgets** has the details.
@@ -27,7 +31,7 @@ Six widgets put the figures on your phone's home screen: **Power now**, **Batter
 
 ## Set it up
 
-1. Open **Settings** in the app.
+1. Open **Settings** in the app. **Find devices** there searches your home network for inverters, chargers and air conditioners and sets up the ones you choose (most kinds haven't been tried on real equipment yet, so check each result). If a device's address later changes, SolarWatch looks for it by serial number, air conditioners on your network included.
 2. Switch on each system you have. Every card has a **Help** button that explains what to enter and where to find it, such as logins, API keys, site IDs and inverter IP addresses.
 3. Tap **Save**. The **Home** page fills in within a minute.
 4. Under **Energy and money**, enter your feed-in rate and, if you like, your purchase rates and daily supply charge, so Trends can show what you earned and spent, and the Home page can keep score on this bill. Add your battery's size under **Battery and solar panels** to see how long it will last at the current rate, and check **Grid connection** for your phases, network and export limit. With a SolarWatch server and a GoodWe or (experimental) Sungrow SH hybrid, **Installer → Selling** can sell spare battery energy in a short full-power burst in your high feed-in windows (off by default, with a dry run). With a myenergi Zappi and a GoodWe, Sungrow, Huawei, SolarEdge, Fronius, Deye / Sunsynk, FoxESS, Sigenergy or SMA battery, **Installer → Spare solar for the car** can pause battery charging so the car in Eco+ gets the spare solar (off by default). Add your panels there too, and your location under **App → Sunrise and sunset**, and the Home page shows a **Next days** forecast of what the panels should make (as a likely range) and what the home uses, and Trends charts how the forecast compared with what your panels really made. Charge and discharge windows set on a GoodWe, Huawei LUNA2000 or Sungrow SH (a nightly TOU discharge, say) show as bands on the battery graph and are counted by the plan, when you use a SolarWatch server. With a battery set up, a **Battery plan** card says how long the battery lasts and how much to top up in a free power window to avoid paying for grid power. If your feed-in tariff has windows that pay more, it also says how much you could sell from the battery in them and still refill free; it only advises.
@@ -49,7 +53,7 @@ The server also has a web interface that works in any browser, so **iPhone and i
 
 ### Home Assistant
 
-With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. It can also read power sensors you already have in Home Assistant, such as a hot water system or pool pump, and show them on the Home page (**Read from Home Assistant** in the same place). The app's **Help → Home Assistant** and **Help → Reading Home Assistant sensors** walk through it.
+With the server, SolarWatch can send your solar, home, grid, battery and EV figures to Home Assistant over MQTT (Settings → SolarWatch server → Home Assistant (MQTT)), ready for Home Assistant's Energy dashboard. It can also read power sensors you already have in Home Assistant, such as a hot water system or pool pump, and show them on the Home page (**Read from Home Assistant** in the same place, where **Find sensors on the broker** lists them to add). The app's **Help → Home Assistant** and **Help → Reading Home Assistant sensors** walk through it.
 
 ### Moving the server to a new machine
 
